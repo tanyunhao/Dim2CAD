@@ -1,0 +1,146 @@
+# Universal Project .gitignore Template
+# Usage: Delete or un‑comment rules applicable to your project, keep the common sections.
+# This file applies to the entire repository when placed in the project root directory.
+
+# ──────────────────────────────────────
+# General Rules
+# ──────────────────────────────────────
+
+# Operating System Generated Files
+*.DS_Store
+*.DS_Store?
+._*
+.Spotlight‑V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vs/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+.~lock.*
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# ──────────────────────────────────────
+# Python
+# ──────────────────────────────────────
+
+# Bytecode & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+venv/
+.venv/
+virtualenv/
+
+# Distribution Packages
+*.egg‑info/
+*.egg
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop‑eggs/
+.eggs/
+
+# ──────────────────────────────────────
+# Node.js / JavaScript / TypeScript
+# ──────────────────────────────────────
+
+#node_modules/
+#.next/
+#.nuxt/
+#.output/
+#.vercel/
+#dist/
+#build/
+#*.tsbuildinfo
+#.eslintcache
+#.turbo/
+#.pnpm‑store/
+
+# ──────────────────────────────────────
+# C / C++
+# ──────────────────────────────────────
+
+#x64/
+#x86/
+#Debug/
+#Release/
+#*.obj
+#*.exe
+#*.lib
+#*.dll
+#*.pdb
+#*.ilk
+#*.exp
+#CMakeFiles/
+#cmake_install.cmake
+#CMakeCache.txt
+#*.sln.docstates
+
+# ──────────────────────────────────────
+# Rust
+# ──────────────────────────────────────
+
+#target/
+#Cargo.lock   # Keep for binary projects; may ignore for library projects
+
+# ──────────────────────────────────────
+# Java / Kotlin / JVM
+# ──────────────────────────────────────
+
+#*.class
+#*.jar
+#*.war
+#target/
+#build/
+#.gradle/
+#.mvn/
+#!**/src/main/**/build/
+#!**/src/test/**/build/
+
+# ──────────────────────────────────────
+# Go
+# ──────────────────────────────────────
+
+#*.exe
+#*.test
+#*.out
+#vendor/    # Unless you are using vendor mode
+
+# ──────────────────────────────────────
+# Docker
+# ──────────────────────────────────────
+
+#.docker/
+
+# ──────────────────────────────────────
+# Sensitive Data & Credentials
+# ──────────────────────────────────────
+
+#.env
+#.env.local
+#.env.*.local
+#*.key
+#*.pem
+#*.cert
